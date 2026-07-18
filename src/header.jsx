@@ -11,7 +11,7 @@ const Header = () => {
 
             <nav className="nav">
                 <ul>
-                    <li><Link to='/'>Home</Link></li>
+                    <li><Link to='/'>Our Product</Link></li>
 
                 </ul>
             </nav>
