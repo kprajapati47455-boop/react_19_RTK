@@ -7,7 +7,7 @@ const Header = () => {
 
     <div>
  <header className="header">
-            <div className="logo">MyShop</div>
+            <div className="logo">Apna Grocery</div>
 
             <nav className="nav">
                 <ul>

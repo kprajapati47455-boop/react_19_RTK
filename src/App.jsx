@@ -5,6 +5,7 @@ import Productcart from './product';
 import { allclearItem } from './redux/slice';
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import Cartlist from './cartkist';
+import Footer from './footer';
   function App(){
     const dispatch=useDispatch()
   return (
@@ -24,6 +25,7 @@ import Cartlist from './cartkist';
         
         
       </Routes>
+      <Footer/>
       </BrowserRouter>
     </div>
   )
