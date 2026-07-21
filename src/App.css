@@ -73,7 +73,6 @@
 
 .product-card{
   background:white;
-  
   padding:20px;
   border-radius:10px;
   text-align:center;
@@ -180,11 +179,4 @@ border-radius: 10px;
 .cart-footer{
   text-align: right;
   font-weight: bold;
-}
-.footer{
-  height: 50px;
-  background-color: black;
-  color: white;
-  padding: 10px;
-  text-align: left;
 }
